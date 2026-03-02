@@ -3,7 +3,7 @@
 > **"사용자의 취향을 빠르고 정확하게 찾아주는 직관적인 UI와 효율적인 컴포넌트 설계에 집중한 의류 커머스 서비스입니다."**
 
 <div align="center">
-  <img src="https://github.com/user-attachments/assets/a94f4835-ea9a-4d38-9093-c08d479cda46" width="100">
+  <img src="https://github.com/user-attachments/assets/a94f4835-ea9a-4d38-9093-c08d479cda46">
   <img src="https://github.com/user-attachments/assets/8ac67fdd-97ff-4d2e-9953-2000683f2645" width="100">
 </div>
 
