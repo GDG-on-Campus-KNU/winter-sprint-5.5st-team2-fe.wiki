@@ -7,7 +7,8 @@
 ---
 
 # 기술 스택
-| Frontend | React, JavaScript, Zustand, Vite |
+| Frontend | React, JavaScript, Zustand, Vite |  
+
 | Design | Figma |
 ---
 
