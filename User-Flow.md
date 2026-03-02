@@ -9,7 +9,7 @@
 - **핵심 경험**: 간편한 회원가입을 통해 서비스 접근성을 높이고, 로그인 후 개인화된 쇼핑 환경 제공
 - **주요 흐름**: 홈 -> 로그인/회원가입 -> 인증 완료 -> 서비스 메인 진입.
 <div>
-<img width="2580" height="3957" alt="image" src="https://github.com/user-attachments/assets/5ff6a1e0-71df-40a1-b77f-ebaaeba59ed4" />
+<img alt="image" src="https://github.com/user-attachments/assets/5ff6a1e0-71df-40a1-b77f-ebaaeba59ed4" />
 <div>
 
 
@@ -20,9 +20,9 @@
   - 메인 상품 리스트 탐색
   - 상품 상세 정보 확인
   - 장바구니 담기(Cart)를 통한 구매 후보 선정
-- **주요 흐름**: 메인 리스트 -> 상세 페이지 -> 장바구니 담기.
+- **주요 흐름**: 메인 페이지 -> 상세 페이지 -> 장바구니 담기.
 <div>
-<img width="5216" height="4378" alt="image" src="https://github.com/user-attachments/assets/b513be9d-495a-411f-91d2-31b41c4141c8" />
+<img alt="image" src="https://github.com/user-attachments/assets/b513be9d-495a-411f-91d2-31b41c4141c8" />
 <div>
 
 ### 3️⃣ 주문 및 결제 (Order & Checkout)
@@ -31,14 +31,13 @@
 - **주요 흐름**: 장바구니 -> 주문서 작성(배송지 선택/추가) -> 결제 진행 -> 주문 완료.
 
 <div>
-<img width="2977" height="4001" alt="image" src="https://github.com/user-attachments/assets/26733f5d-e72c-4040-9e7d-b803af0f5ef3" />
+<img alt="image" src="https://github.com/user-attachments/assets/26733f5d-e72c-4040-9e7d-b803af0f5ef3" />
 <div>
 
 ---
 
 ## 📊 액티비티 다이아그램 (Activity Diagram)
-*유저의 실제 이동 경로와 조건 분기를 시각화한 다이아그램입니다.*
-전체 액티비티 다이아그램를 첨부하였습니다.
+*유저의 실제 이동 경로와 조건 분기를 시각화한 다이아그램입니다.전체 액티비티 다이아그램를 첨부하였습니다.*
 
 <div>
   <img src="https://github.com/user-attachments/assets/c459674e-004c-4a29-ab2d-926f43e2cd39">
