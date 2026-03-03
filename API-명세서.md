@@ -44,7 +44,7 @@
   "sizesOptions": ["string"],
   "detailImages": ["string"],
   "rating": 0.1
-}
+}  
 
 ## 📦 3. 상품(Menus/Products) 도메인
 
