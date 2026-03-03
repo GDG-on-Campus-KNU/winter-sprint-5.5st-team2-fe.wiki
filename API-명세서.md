@@ -34,7 +34,6 @@
 
 ### [GET] 상품 상세 정보
 - **상세 조회**: `/api/products/{productId}`
-- **주요 응답 데이터**:
 
 ## 📦 3. 상품(Menus/Products) 도메인
 
