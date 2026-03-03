@@ -6,7 +6,7 @@
 <img alt="week3" src="https://github.com/user-attachments/assets/1a280c0a-cfc9-47b3-9b9c-9ecda31bc8dc" />
 
 GUI
-<img width="6500" height="5203" alt="week3 (1)" src="https://github.com/user-attachments/assets/b46afa07-7bfa-4188-9ae3-b8f8cf637e99" />
+<img alt="week3 (1)" src="https://github.com/user-attachments/assets/b46afa07-7bfa-4188-9ae3-b8f8cf637e99" />
 <div>
 
 ### 📚 주요 학습 내용
