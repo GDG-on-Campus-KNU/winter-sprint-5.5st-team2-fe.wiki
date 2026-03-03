@@ -35,16 +35,6 @@
 ### [GET] 상품 상세 정보
 - **상세 조회**: `/api/products/{productId}`
 - **주요 응답 데이터**:
-```json
-{
-  "id": 9007199254740991,
-  "brand": "string",
-  "name": "string",
-  "price": 1073741824,
-  "sizesOptions": ["string"],
-  "detailImages": ["string"],
-  "rating": 0.1
-}  
 
 ## 📦 3. 상품(Menus/Products) 도메인
 
