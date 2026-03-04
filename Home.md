@@ -24,3 +24,7 @@
 | **최연우** | **FE Developer** | • 서비스 UI 구현 및 인터랙션 디자인 적용<br>• 쿠폰 시스템 API 연동 및 예외 처리 |
 | **조은비** | **FE Developer** | • **공통 UI 컴포넌트 라이브러리** 구축 (재사용성 강화)<br>• **Zustand를 활용한 로그인 및 사용자 인증** 전역 상태 관리 |
 | **김수정** | **Designer** | • UX 기반 와이어프레임 및 GUI 설계<br>• 브랜드 아이덴티티(BI) 및 전체 비주얼 시스템 구축 |
+
+##🎥데모영상
+https://github.com/user-attachments/assets/cf14f81f-98c3-4234-970c-8eb53c956876
+
